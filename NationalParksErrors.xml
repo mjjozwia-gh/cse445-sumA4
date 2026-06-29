@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<NationalPark xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://mjjozwia-gh.github.io/cse445-sumA4/NationalParks.xsd">
+
+    <NationalPark Rating="4.9">
+        <Name>Grand Canyon</Name>
+        <Phone>928-638-7496</Phone>
+        <Phone>888-297-2757</Phone>
+        <Phone>866-499-2574</Phone>
+        <Address NearestAirport="FlagStaff">
+            <Number>8</Number>
+            <Street>S Entrance Road</Street>
+            <City>Grand Canyon</City>
+            <State>AZ</State>
+            <Zip>86023</Zip>
+        </Address>
+    </NationalPark>
+
+
+    <NationalPark Rating="4.8">
+        <Name>Yellowstone National Park</Name>
+        <Phone>307-344-7381</Phone>
+        <Address NearestAirport="Jackson Hole">
+            <Number>1</Number>
+            <Street>Grand Loop Road</Street>
+            <City>Yellowstone National Park</City>
+            <State>WY</State>
+            <Zip>82190</Zip>
+        </Address>
+    </NationalPark>
+
+
+
+    <NationalPark Rating="4.8">
+        <Name>Zion</Name>
+        <Phone>435-772-3256</Phone>
+        <Address NearestAirport="St. George Regional">
+            <Number>1</Number>
+            <Street>Zion Park Blvd</Street>
+            <City>Springdale</City>
+            <State>UT</State>
+            <Zip>84767</Zip>
+        </Address>
+    </NationalPark>
+
+
+
+
+
+    <NationalPark Rating="4.7">
+        <Name>Death Valley</Name>
+        <Phone>760-786-3200</Phone>
+        
+            <Number>328</Number>
+            <Street>Greenland Blvd</Street>
+            <City>Death Valley</City>
+            <State>CA</State>
+            <Zip>92328</Zip>
+        </Address>
+    </NationalPark>
+
+    <NationalPark Rating="4.8">
+        <Name>Yosemite</Name>
+        
+        <Address NearestAirport="Fresno Yosemite">
+            <Number>9000</Number>
+            <Street>Village Drive</Street>
+            <City>Yosemite Valley</City>
+            <State>CA</State>
+            <Zip>95389</Zip>
+        
+    </NationalPark>
+
+
+    <NationalPark Rating="4.6">
+        <Name>Denali</Name>
+        <Name>Everglades</Name>
+        <Phone>907-683-9532</Phone>
+        <Address NearestAirport="Fairbanks International">
+            <Number>1</Number>
+            <Street>Park Road</Street>
+            <City>Denali Park</City>
+            <State>AK</State>
+            <Zip>99755</Zip>
+        </Address>
+    </NationalPark>
+
+
+
+    <NationalPark>
+        <Name>Olympic</Name>
+        <Phone>360-565-3130</Phone>
+        <Address NearestAirport="Seattle-Tacoma International">
+            <Number>3002</Number>
+            <Street>Mt Angeles Rd</Street>
+            <City>Port Angeles</City>
+            <State>WA</State>
+            <Zip>98362</Zip>
+        </Address>
+    </NationalPark>
+
+
+    <NationalPark Rating="4.8">
+        <Name>Sleeping Bear Dunes</Name>
+        <Phone>231-326-4700</Phone>
+        <Address NearestAirport="Cherry Capital">
+            <Number>9922</Number>
+            <Street>Front Street</Street>
+            <City>Empire</City>
+            <State>MI</State>
+            <Zip>49630</Zip>
+        </Address>
+    </NationalPark>
+
+
+    <NationalPark Rating="4.9">
+        <Name>Acadia</Name>
+        <Phone>207-288-3338</Phone>
+        <Address NearestAirport="Hancock County-Bar Harbor">
+            <Number>25</Number>
+            <Street>Visitor Center Road</Street>
+            <City>Bar Harbor</City>
+            <State>ME</State>
+            <Zip>04609</Zip>
+        </Address>
+    </NationalPark>
+
+
+
+    <NationalPark Rating="4.8">
+        <Name>Glacier</Name>
+        <Phone>406-888-7800</Phone>
+        <Address NearestAirport="Glacier Park International">
+            <Number>64</Number>
+            <Street>Grinnell Drive</Street>
+            <City>West Glacier</City>
+            <State>MT</State>
+            <Zip>59936</Zip>
+        </Address>
+    </NationalPark>
+
+</NationalPark>
+
+
+
